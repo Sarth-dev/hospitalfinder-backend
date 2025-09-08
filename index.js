@@ -3,7 +3,7 @@ const cors = require('cors');
 
 const app = express();
 app.use(cors({
-  origin: 'http://localhost:3000'
+  origin: 'https://hospital-finder-sandy.vercel.app'
 }));
 app.use(express.json());
 
